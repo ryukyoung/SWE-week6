@@ -15,12 +15,12 @@ const ProjectsPage = () => {
     },
     {
       title: "나의 프로젝트2",
-      description: "캡스톤 프로젝트에서의 딥러닝 기반 영상 분류 시스템",
+      description: "쉼터 찾기 애플리케이션 프로젝트",
+      link: "https://github.com/Safe-On/Safe-On",
     },
     {
       title: "나의 프로젝트3",
       description: "나만의 맛집 저장리스트 ~~",
-      link: "https://map.naver.com/p/entry/place/18697937?c=15.00,0,0,0,dh",
     },
   ];
 

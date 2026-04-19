@@ -5,7 +5,7 @@ const HomePage = () => {
   const features = [
     {
       title: "소개",
-      description: "제 소개입니다.",
+      description: "동국대학교 정보통신공학과 임류경",
     },
     {
       title: "프로젝트",
@@ -13,11 +13,11 @@ const HomePage = () => {
     },
     {
       title: "연락처",
-      description: "저에게 연락하는 방법입니다.",
+      description: "email: dogxx11xx@naver.com",
     },
     {
-      title: "여러분이 원하는",
-      description: "항목을 새로 만들어 보세요.",
+      title: "잘 부탁드립니다.",
+      description: "열심히 하겠습니다!",
     },
   ];
 
